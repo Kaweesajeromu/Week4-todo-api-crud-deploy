@@ -1,0 +1,22 @@
+{
+  "name": "week3-crud-todo-api",
+  "version": "1.0.0",
+  "description": "Week 3 CRUD Todo API assignment using Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "crud",
+    "todo",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
